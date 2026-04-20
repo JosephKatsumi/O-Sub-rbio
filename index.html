@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Subúrbio - Blog de Caçadores Urbanos</title>
+    <style>
+        /* Estilo anos 2000 - preto e vermelho */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="black"/><circle cx="50" cy="50" r="1.5" fill="%23330000"/><circle cx="20" cy="80" r="1" fill="%23330000"/><circle cx="80" cy="20" r="1" fill="%23330000"/></svg>');
+            color: #cc0000;
+            font-family: 'Courier New', 'Fixedsys', monospace;
+            font-size: 14px;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background-color: #0a0a0a;
+            border: 2px solid #cc0000;
+            padding: 20px;
+            box-shadow: 0 0 8px #cc0000;
+        }
+        h1 {
+            color: #ff3333;
+            text-shadow: 0 0 3px #cc0000;
+            border-bottom: 2px solid #cc0000;
+            padding-bottom: 8px;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+        h2, h3 {
+            color: #ff3333;
+            border-bottom: 1px dashed #cc0000;
+            padding-bottom: 5px;
+            margin-top: 15px;
+        }
+        .nav {
+            text-align: center;
+            margin-bottom: 20px;
+            word-spacing: 20px;
+            border-bottom: 1px solid #cc0000;
+            padding-bottom: 10px;
+        }
+        .nav a {
+            color: #cc0000;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .nav a:hover {
+            color: #ffffff;
+            background-color: #cc0000;
+            padding: 2px 4px;
+        }
+        .post {
+            border: 1px solid #cc0000;
+            padding: 12px;
+            margin: 15px 0;
+            background-color: #0c0c0c;
+        }
+        .post-date {
+            font-size: 11px;
+            color: #990000;
+            text-align: right;
+            margin-top: 8px;
+        }
+        button, input, textarea {
+            background-color: #000000;
+            border: 1px solid #cc0000;
+            color: #cc0000;
+            font-family: monospace;
+            padding: 5px;
+            margin: 2px;
+        }
+        button {
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #cc0000;
+            color: #000000;
+        }
+        .form-group {
+            margin: 10px 0;
+        }
+        .member-list, .guestbook-list, .other-posts {
+            border: 1px solid #660000;
+            padding: 10px;
+            max-height: 200px;
+            overflow-y: auto;
+            background-color: #050505;
+            margin-bottom: 15px;
+        }
+        .guestbook-entry {
+            border-bottom: 1px dotted #660000;
+            margin-bottom: 5px;
+            padding: 5px;
+        }
+        hr {
+            border-color: #cc0000;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 11px;
+            color: #993333;
+            border-top: 1px solid #cc0000;
+            padding-top: 10px;
+        }
+        input, textarea {
+            width: 95%;
+            background-color: #111;
+        }
+        .sidebar {
+            float: right;
+            width: 32%;
+            margin-left: 15px;
+            padding: 10px;
+            border: 1px solid #cc0000;
+            background-color: #0a0a0a;
+        }
+        .content {
+            overflow: hidden;
+        }
+        .other-posts a {
+            color: #ff6666;
+            text-decoration: none;
+            display: block;
+            padding: 4px 0;
+            border-bottom: 1px dotted #330000;
+        }
+        .other-posts a:hover {
+            color: white;
+            background-color: #990000;
+            padding-left: 5px;
+        }
+        .symbol {
+            color: #ff3333;
+            font-weight: bold;
+        }
+        @media (max-width: 700px) {
+            .sidebar { float: none; width: auto; margin-left: 0; margin-top: 20px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="nav">
+        <a href="#">★ HOME</a> | 
+        <a href="#">► PLANO</a> | 
+        <a href="#">■ MEMBROS</a> | 
+        <a href="#">✪ GUESTBOOK</a> |
+        <a href="#">✯ ARQUIVO</a>
+    </div>
+    <h1>O S U B Ú R B I O</h1>
+    <div style="font-size: 11px; color: #990000; margin-bottom: 15px;">✦ blog de explorações urbanas e fenômenos paranormais ✦</div>
+    <hr>
+
+    <div class="content">
+        <div class="sidebar">
+            <h3>✪ OUTROS POSTS</h3>
+            <div class="other-posts">
+                <a href="#">★ [2004-10-05] Fantasma na estação abandonada - por Carla</a>
+                <a href="#">★ [2004-10-01] Alguém topa ir no Hospital São Rafael?</a>
+                <a href="#">★ [2004-09-28] O que vocês acham daquela casa na Rua das Acácias?</a>
+                <a href="#">★ [2004-09-20] Relato: Vultos no Parque Industrial</a>
+                <a href="#">★ [2004-09-15] Chamada: explorar o túnel da linha férrea</a>
+                <a href="#">★ [2004-09-10] Dicas de equipamento para noite de investigação</a>
+                <a href="#"><em>✪ + posts antigos...</em></a>
+            </div>
+
+            <h3>✯ PLANO PROVISÓRIO</h3>
+            <p><strong>► Encontro:</strong> sábado, 22:00, frente ao ponto de ônibus da Praça Nova</p>
+            <p><strong>► Regras:</strong> não entrar sozinho, respeito ao local, nada de vandalismo</p>
+            <p><strong>► Equipamento:</strong> lanterna, luvas, sapato resistente, água</p>
+            <hr>
+            <h3>■ DIÁRIO DE EXPLORAÇÃO</h3>
+            <div id="diario">
+                <em>✦ Nenhum registro ainda. Seja o primeiro a contar a aventura.</em>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="post">
+                <h2>✪ CHAMADA: EXPLORADORES PROCURA-SE!</h2>
+                <p><strong>por Lucas</strong> ★ 19 anos ★</p>
+                <p>Olá! Meu nome é Lucas. Tenho 19 anos e desde criança curto lugares abandonados – prédios vazios, fábricas velhas, aquela casa no fim da rua. Quero formar um grupo para ir ao antigo <strong>Prédio das Flores</strong>. Dizem que há coisas estranhas lá dentro. Se você curtir aventura, leve lanterna, câmera (se tiver filme), e mente aberta.</p>
+                <div class="post-date">Publicado: 12/10/2004 – 21:03</div>
+            </div>
+
+            <h3>✪ QUERO IR!</h3>
+            <div id="formQueroIr">
+                <div class="form-group"><input type="text" id="nomeMembro" placeholder="Seu nome"></div>
+                <div class="form-group"><input type="text" id="idadeMembro" placeholder="Idade (opcional)"></div>
+                <div class="form-group"><textarea id="msgMembro" rows="2" placeholder="Mensagem curta"></textarea></div>
+                <button id="btnEntrar">► Entrar no grupo</button>
+                <button id="btnLimparForm">■ Limpar</button>
+            </div>
+
+            <h3>✦ MEMBROS INSCRITOS (<span id="contMembros">0</span>)</h3>
+            <div id="listaMembros" class="member-list">
+                <em>Nenhum membro ainda.</em>
+            </div>
+
+            <h3>✪ GUESTBOOK</h3>
+            <div id="formGuestbook">
+                <div class="form-group"><input type="text" id="nomeGuest" placeholder="Seu nome"></div>
+                <div class="form-group"><textarea id="msgGuest" rows="2" placeholder="Deixe uma mensagem"></textarea></div>
+                <button id="btnAssinar">✯ Assinar</button>
+            </div>
+            <div id="guestbookList" class="guestbook-list">
+                <em>Nenhuma mensagem ainda.</em>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        ★ O Subúrbio - desde 2004 ★ | Contador de visitas: <span id="contador">000001</span> | ✪ hospedado no Geocities
+    </div>
+</div>
+
+<script>
+    // ============================================================
+    // SEU LINK DO GOOGLE APPS SCRIPT (já inserido)
+    // ============================================================
+    const URL_DO_APP_SCRIPT = 'https://script.google.com/macros/s/AKfycbyK9McQpvrZz9R4Vc5D_PLLO0QXCmc5jMhRF_X5PmJy3TtRcmvRDjQFr2kDQkn89Y4/exec';
+
+    // Dados em memória (localStorage para exibição local, mas o principal é a planilha)
+    let membros = [];
+    let guestbook = [];
+
+    // Função para enviar dados ao Google Sheets
+    async function enviarParaPlanilha(dados) {
+        try {
+            const response = await fetch(URL_DO_APP_SCRIPT, {
+                method: 'POST',
+                mode: 'no-cors', // necessário para Apps Script funcionar sem CORS
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(dados)
+            });
+            // Como usamos 'no-cors', não conseguimos ler a resposta, mas o envio acontece.
+            console.log('Dados enviados para a planilha:', dados);
+        } catch (erro) {
+            console.error('Erro ao enviar para planilha:', erro);
+        }
+    }
+
+    function atualizarMembros() {
+        const container = document.getElementById('listaMembros');
+        const contSpan = document.getElementById('contMembros');
+        contSpan.innerText = membros.length;
+        if (membros.length === 0) {
+            container.innerHTML = '<em>✦ Nenhum membro ainda.</em>';
+            return;
+        }
+        let html = '<ol style="margin:0; padding-left:20px;">';
+        membros.forEach(m => {
+            html += `<li><strong>${escapeHtml(m.nome)}</strong> ${m.idade ? `(${m.idade} anos)` : ''}<br><small>${escapeHtml(m.mensagem)}</small></li>`;
+        });
+        html += '</ol>';
+        container.innerHTML = html;
+    }
+
+    function atualizarGuestbook() {
+        const container = document.getElementById('guestbookList');
+        if (guestbook.length === 0) {
+            container.innerHTML = '<em>✦ Nenhuma mensagem ainda.</em>';
+            return;
+        }
+        let html = '';
+        guestbook.slice().reverse().forEach(g => {
+            html += `<div class="guestbook-entry"><strong>${escapeHtml(g.nome)}</strong> disse:<br>“${escapeHtml(g.mensagem)}”<br><small>${g.data}</small></div>`;
+        });
+        container.innerHTML = html;
+    }
+
+    function escapeHtml(str) {
+        if (!str) return '';
+        return str.replace(/[&<>]/g, function(m) {
+            if (m === '&') return '&amp;';
+            if (m === '<') return '&lt;';
+            if (m === '>') return '&gt;';
+            return m;
+        });
+    }
+
+    // Adicionar membro (envia para planilha E salva localmente)
+    document.getElementById('btnEntrar').addEventListener('click', async () => {
+        const nome = document.getElementById('nomeMembro').value.trim();
+        const idade = document.getElementById('idadeMembro').value.trim();
+        const mensagem = document.getElementById('msgMembro').value.trim();
+        if (nome === "") {
+            alert("Digite seu nome!");
+            return;
+        }
+        const dadosMembro = {
+            nome: nome,
+            idade: idade,
+            mensagem: mensagem,
+            tipo: "membro"
+        };
+        // Envia para sua planilha
+        await enviarParaPlanilha(dadosMembro);
+        
+        // Também guarda localmente para exibição imediata
+        membros.push({ nome, idade, mensagem });
+        atualizarMembros();
+        
+        // Limpa os campos
+        document.getElementById('nomeMembro').value = '';
+        document.getElementById('idadeMembro').value = '';
+        document.getElementById('msgMembro').value = '';
+        salvarDadosLocal();
+    });
+
+    document.getElementById('btnLimparForm').addEventListener('click', () => {
+        document.getElementById('nomeMembro').value = '';
+        document.getElementById('idadeMembro').value = '';
+        document.getElementById('msgMembro').value = '';
+    });
+
+    // Guestbook (envia para planilha E salva localmente)
+    document.getElementById('btnAssinar').addEventListener('click', async () => {
+        const nome = document.getElementById('nomeGuest').value.trim();
+        const msg = document.getElementById('msgGuest').value.trim();
+        if (nome === "" || msg === "") {
+            alert("Preencha nome e mensagem!");
+            return;
+        }
+        const dadosGuest = {
+            nome: nome,
+            idade: "",
+            mensagem: msg,
+            tipo: "guestbook"
+        };
+        await enviarParaPlanilha(dadosGuest);
+        
+        const data = new Date().toLocaleString('pt-BR');
+        guestbook.push({ nome, mensagem: msg, data });
+        atualizarGuestbook();
+        
+        document.getElementById('nomeGuest').value = '';
+        document.getElementById('msgGuest').value = '';
+        salvarDadosLocal();
+    });
+
+    // Contador de visitas (localStorage)
+    let cont = localStorage.getItem('visitCountSuburbio');
+    if (cont === null) cont = 1;
+    else cont = parseInt(cont) + 1;
+    localStorage.setItem('visitCountSuburbio', cont);
+    document.getElementById('contador').innerText = String(cont).padStart(6, '0');
+
+    // Carregar dados salvos localmente (para exibir na tela)
+    function carregarDadosLocal() {
+        const savedMembros = localStorage.getItem('suburbioMembros');
+        const savedGuest = localStorage.getItem('suburbioGuestbook');
+        if (savedMembros) {
+            try {
+                membros = JSON.parse(savedMembros);
+                atualizarMembros();
+            } catch(e) {}
+        }
+        if (savedGuest) {
+            try {
+                guestbook = JSON.parse(savedGuest);
+                atualizarGuestbook();
+            } catch(e) {}
+        }
+    }
+
+    function salvarDadosLocal() {
+        localStorage.setItem('suburbioMembros', JSON.stringify(membros));
+        localStorage.setItem('suburbioGuestbook', JSON.stringify(guestbook));
+    }
+
+    carregarDadosLocal();
+    setInterval(salvarDadosLocal, 3000);
+    window.addEventListener('beforeunload', salvarDadosLocal);
+</script>
+</body>
+</html>
